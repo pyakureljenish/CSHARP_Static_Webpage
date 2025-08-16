@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Blockchain White Papers</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <style>
+        .whitepapers-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 32px;
+            justify-content: flex-start;
+        }
+        .whitepaper-card {
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            width: 260px;
+            padding: 16px;
+            background: #fafafa;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .whitepaper-card img {
+            width: 120px;
+            height: 160px;
+            object-fit: cover;
+            margin-bottom: 12px;
+            cursor: pointer;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            transition: box-shadow 0.2s;
+        }
+        .whitepaper-card img:hover {
+            box-shadow: 0 0 8px #0078d7;
+        }
+        .whitepaper-title {
+            font-size: 1.1em;
+            font-weight: bold;
+            margin-bottom: 6px;
+        }
+        .whitepaper-founder {
+            font-size: 0.95em;
+            color: #555;
+            margin-bottom: 10px;
+        }
+        .whitepaper-desc {
+            font-size: 0.97em;
+            margin-bottom: 12px;
+            text-align: center;
+        }
+        .whitepaper-actions a {
+            margin: 0 8px;
+            text-decoration: none;
+            color: #0078d7;
+            font-weight: 500;
+        }
+        .whitepaper-actions a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Blockchain White Papers</h1>
+        <div class="whitepapers-container">
+            <!-- Bitcoin -->
+            <div class="whitepaper-card">
+                <img src="/images/bitcoin.jpg" alt="Bitcoin White Paper" onclick="window.open('/pdfs/bitcoin-whitepaper.pdf', '_blank')">
+                <div class="whitepaper-title">Bitcoin</div>
+                <div class="whitepaper-founder">Founder: Satoshi Nakamoto</div>
+                <div class="whitepaper-desc">
+                    The original white paper introducing Bitcoin, the first decentralized cryptocurrency and blockchain.
+                </div>
+                <div class="whitepaper-actions">
+                    <a href="/pdfs/bitcoin.pdf" target="_blank">Read PDF</a> |
+                    <a href="/pdfs/bitcoin.pdf" download>Download</a>
+                </div>
+            </div>
+            <!-- Ethereum -->
+            <div class="whitepaper-card">
+                <img src="/images/ethereum.jpeg" alt="Ethereum White Paper" onclick="window.open('/pdfs/ethereum-whitepaper.pdf', '_blank')">
+                <div class="whitepaper-title">Ethereum</div>
+                <div class="whitepaper-founder">Founder: Vitalik Buterin</div>
+                <div class="whitepaper-desc">
+                    Ethereum's white paper describes a blockchain platform for smart contracts and decentralized applications.
+                </div>
+                <div class="whitepaper-actions">
+                    <a href="/pdfs/ethereum.pdf" target="_blank">Read PDF</a> |
+                    <a href="/pdfs/ethereum.pdf" download>Download</a>
+                </div>
+            </div>
+            <!-- Sui -->
+            <div class="whitepaper-card">
+                <img src="/images/sui.png" alt="Sui White Paper" onclick="window.open('/pdfs/sui-whitepaper.pdf', '_blank')">
+                <div class="whitepaper-title">Sui</div>
+                <div class="whitepaper-founder">Founder: Mysten Labs (Evan Cheng, Sam Blackshear, et al.)</div>
+                <div class="whitepaper-desc">
+                    Sui's white paper presents a high-performance, scalable Layer 1 blockchain for asset-centric applications.
+                </div>
+                <div class="whitepaper-actions">
+                    <a href="/pdfs/sui.pdf" target="_blank">Read PDF</a> |
+                    <a href="/pdfs/sui.pdf" download>Download</a>
+                </div>
+            </div>
+            <!-- Cardano -->
+            <div class="whitepaper-card">
+                <img src="/images/cardano.jpeg" alt="Cardano White Paper" onclick="window.open('/pdfs/cardano-whitepaper.pdf', '_blank')">
+                <div class="whitepaper-title">Cardano</div>
+                <div class="whitepaper-founder">Founder: Charles Hoskinson</div>
+                <div class="whitepaper-desc">
+                    Cardano's white paper outlines a research-driven approach to blockchain and proof-of-stake consensus.
+                </div>
+                <div class="whitepaper-actions">
+                    <a href="/pdfs/cardano.pdf" target="_blank">Read PDF</a> |
+                    <a href="/pdfs/cardano.pdf" download>Download</a>
+                </div>
+            </div>
+            <!-- Solana -->
+            <div class="whitepaper-card">
+                <img src="/images/solana.webp" alt="Solana White Paper" onclick="window.open('/pdfs/solana-whitepaper.pdf', '_blank')">
+                <div class="whitepaper-title">Solana</div>
+                <div class="whitepaper-founder">Founder: Anatoly Yakovenko</div>
+                <div class="whitepaper-desc">
+                    Solana's white paper details a high-throughput blockchain using Proof of History and other innovations.
+                </div>
+                <div class="whitepaper-actions">
+                    <a href="/pdfs/solana.pdf" target="_blank">Read PDF</a> |
+                    <a href="/pdfs/solana.pdf" download>Download</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
